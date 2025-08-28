@@ -1,0 +1,188 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f9f9f9;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #0077cc;
+}
+
+/* Buttons */
+.btn {
+  background: #0077cc;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #005fa3;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(to right, #3b82f6, #06b6d4);
+  color: white;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+.hero {
+  position: relative;
+  background: linear-gradient(to right, #3b82f6, #06b6d4);
+  color: white;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2); /* subtle dark overlay */
+}
+
+.hero-content {
+  position: relative; /* keeps text above overlay */
+  z-index: 1;
+}
+
+.hero h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+.hero p1 {
+ font-size: 22px;
+  font-weight: 300;   /* lighter look */
+  letter-spacing: 1px;
+  margin-bottom: 35px;
+}
+.hero p {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  font-size: 18px;
+  padding: 12px 28px;
+}
+.hero .btn {
+  background: white;
+  color: #2563eb;
+  border-radius: 50px;   /* pill shape */
+  transition: 0.3s ease-in-out;
+}
+
+.hero .btn:hover {
+  background: #2563eb;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Sections */
+.section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.section.gray {
+  background: #f0f0f0;
+  padding: 60px 20px;
+  border-radius: 10px;
+}
+
+.section h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #0077cc;
+}
+
+/* Apply Section */
+.apply {
+  background: #0077cc;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.apply h3 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+}
+/* --- Innovation Section Styles --- */
+.section-intro {
+  margin: 10px auto 30px;
+  max-width: 700px;
+  font-size: 1.1rem;
+  color: #555;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 260px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.card h4 {
+  margin-bottom: 12px;
+  color: #0077cc;
+  font-size: 1.3rem;
+}
